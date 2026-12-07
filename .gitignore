@@ -1,0 +1,13 @@
+# MIMIC-CXR is credentialed data: never commit images, reports or generated CSVs
+data/
+*.csv
+*.jsonl
+*.npz
+*.jpg
+*.png
+*.dcm
+runs/
+*.pt
+*.pth
+__pycache__/
+.env

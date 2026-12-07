@@ -1,0 +1,12 @@
+torch>=2.6
+torchvision
+transformers
+hi-ml-multimodal
+numpy
+pandas
+scikit-learn
+pillow
+tqdm
+matplotlib
+seaborn
+requests
